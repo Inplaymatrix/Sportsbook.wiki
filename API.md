@@ -1,6 +1,6 @@
 # [Back To Sportsbook Home Page](https://github.com/Inplaymatrix/Sportsbook/wiki)
 
-> _** 1. Getbet Detail - How long does API able to get? **_
+> _**** 1. Getbet Detail - How long does API able to get? ****_
 - Current Month + Previouse Last Two Months (Calendar Month)
 
 > _** 2. Getbet Detail result is base on what kind of time? **_
