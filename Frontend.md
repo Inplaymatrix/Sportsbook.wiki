@@ -7,5 +7,5 @@
 - Domain Support HTTPS
 
 > _**3. How does Sunflower Launch Game URL Change Language?**_
-- For Chinese: Sunflower Launch Game URL add /?languageCode=CS or /?languageCode=CHT
+- For Chinese: Sunflower Launch Game URL add **/?languageCode=CS** or **/?languageCode=CHT**
 - Example: http://sfms.qatenv.com/?languageCode=CS
