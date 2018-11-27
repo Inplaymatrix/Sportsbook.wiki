@@ -2,4 +2,4 @@
 
 * [Frontend](https://github.com/Inplaymatrix/Sportsbook/wiki/Frontend)
 * [Backoffice](https://github.com/Inplaymatrix/Sportsbook/wiki/Backoffice)
-* API
+* [API](https://github.com/Inplaymatrix/Sportsbook/wiki/API)
