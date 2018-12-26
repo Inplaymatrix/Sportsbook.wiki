@@ -9,3 +9,5 @@
 > _**3. How does Sunflower Launch Game URL Change Language?**_
 - For Chinese: Sunflower Launch Game URL add _**/?languageCode=CS**_ or _**/?languageCode=CHT**_
 - Example: http://sfms.qatenv.com/?languageCode=CS
+
+![sdfsfasdf](https://prnt.sc/lzm08q)
